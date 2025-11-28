@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DJTOX911 — Contact</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><img src="assets/logo-medium.png" class="logo" alt="logo"><span class="site-title">DJTOX911</span></div>
+  <button class="nav-toggle" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+</header>
+<main class="page-content">
+  <h1>Contact & Bookings</h1>
+  <p>Use the form below to send a booking enquiry. You'll receive a reply within 24–48 hours.</p>
+  <form class="booking-form" action="https://formspree.io/f/your-form-id" method="POST">
+    <label>Name<input name="name" required></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Event Type
+      <select name="event_type">
+        <option>Club Night</option>
+        <option>Wedding</option>
+        <option>Birthday</option>
+        <option>Corporate</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label>Event Date<input name="event_date" type="date"></label>
+    <label>Message<textarea name="message" rows="5"></textarea></label>
+    <button type="submit" class="btn">Send Enquiry</button>
+  </form>
+
+  <section class="contact-details">
+    <h2>Other ways to reach me</h2>
+    <p>Email: <a href="mailto:booking@djtox911.com">booking@djtox911.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/djtox911" target="_blank">@djtox911</a></p>
+    <p>Phone: +27 700 000 000 (update with your number)</p>
+  </section>
+</main>
+<footer class="site-footer">© 2025 DJTOX911</footer>
+</body>
+</html>
